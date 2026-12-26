@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import Select from './select';
-const Filter = ({ filter, onFilterChange, players }) => {
+const Filter = ({onFilterChange, players }) => {
 
     const [localFilter, setLocalFilter] = useState({ track: '', class: '', car: '' });
     const handleChange = (e) => {
