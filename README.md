@@ -1,6 +1,11 @@
-# LMU Leaderboard 🏁
+# LMU Leaderboard – Web 🏁
 
 A web page that shows the leaderboard of **Le Mans Ultimate** lap-time averages collected by the [LMU Tracker](https://github.com/FilipKLGAOlczyk/lmu_tracker_app) desktop app.
+
+**LMU Leaderboard** consists of two repositories:
+
+- **Tracker**: [lmu_tracker_app](https://github.com/FilipKLGAOlczyk/lmu_tracker_app) – Python app that reads the game's telemetry and saves results to the database.
+- **Web page** (this repo): React + Vite front end that displays the ranking.
 
 **Live demo:** https://lmu-leaderboard-page.vercel.app
 
